@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# API Keys & Credentials
+secrets.json
+credentials.json
+service-account.json
+*.pem
+*.key
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build & Distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# LangChain / Vector DBs
+chroma_db/
+chroma/
+vectorstore/
+vectorstores/
+faiss_index/
+*.faiss
+*.pkl
+
+# RAG Documents (optional)
+data/raw/
+data/processed/
+
+# Temporary Files
+temp/
+tmp/
+cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Database
+*.db
+*.sqlite3
+
+# Uploaded Files
+uploads/
+
+# Model Files
+models/
+checkpoints/
+*.ckpt
+*.bin
+*.safetensors
+
+# Node (if frontend exists)
+node_modules/
+.next/
+dist/".env" 

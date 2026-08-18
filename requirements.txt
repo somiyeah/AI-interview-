@@ -1,0 +1,6 @@
+groq
+streamlit
+pdfplumber
+pydantic
+python-dotenv
+websockets
